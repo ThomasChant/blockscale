@@ -2,7 +2,7 @@
 
 **Travel from the Planck length to the observable universe in one interactive 3D journey.**
 
-[▶ Live Demo / 在线体验]([https://thomaschant.github.io/blockscale/#all](https://numberblocksgenerator.net/scale-of-the-universe/)
+[▶ Live Demo / 在线体验](https://numberblocksgenerator.net/scale-of-the-universe/)
 
 Blockscale is a single-page, WebGL-powered scale visualization. Journey through quarks, nucleons, atoms, molecules, cells, everyday objects, mountains, planets, stellar systems, galaxies, and the observable universe, using cubes and familiar objects as a common visual reference.
 
